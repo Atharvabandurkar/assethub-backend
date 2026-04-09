@@ -116,8 +116,4 @@ Backend is working 🚀
 * Use correct database credentials
 * Do not expose sensitive data (like passwords) in public repositories
 
----
 
-## 👨‍💻 Author
-
-Atharva Bandurkar
